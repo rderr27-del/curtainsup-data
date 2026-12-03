@@ -1608,8 +1608,8 @@
                       "type":  "Play",
                       "theater":  "New World Stages",
                       "address":  "340 W. 50th St.",
-                      "firstPreview":  null,
-                      "opening":  "2019-02-11",
+                      "firstPreview":  "2019-02-11",
+                      "opening":  "2019-02-20",
                       "openingLabel":  null,
                       "closing":  null,
                       "openRun":  true,
@@ -1633,8 +1633,8 @@
                       "type":  "Special",
                       "theater":  "New World Stages",
                       "address":  "340 W. 50th St.",
-                      "firstPreview":  null,
-                      "opening":  "2009-09-18",
+                      "firstPreview":  "2007-01-17",
+                      "opening":  "2007-02-15",
                       "openingLabel":  null,
                       "closing":  "2027-01-18",
                       "openRun":  false,
@@ -1658,8 +1658,8 @@
                       "type":  "Special",
                       "theater":  "New World Stages",
                       "address":  "340 W. 50th St.",
-                      "firstPreview":  null,
-                      "opening":  "2019-09-19",
+                      "firstPreview":  "2019-09-19",
+                      "opening":  "2019-09-28",
                       "openingLabel":  null,
                       "closing":  "2027-01-08",
                       "openRun":  false,
@@ -1708,8 +1708,8 @@
                       "type":  "Special",
                       "theater":  "New World Stages",
                       "address":  "340 W. 50th St.",
-                      "firstPreview":  null,
-                      "opening":  "2025-07-20",
+                      "firstPreview":  "2025-07-20",
+                      "opening":  "2025-08-13",
                       "openingLabel":  null,
                       "closing":  "2027-05-31",
                       "openRun":  false,
@@ -2258,8 +2258,8 @@
                       "type":  "Musical",
                       "theater":  "218 West 57th Street",
                       "address":  "218 W. 57th St.",
-                      "firstPreview":  null,
-                      "opening":  "2025-07-31",
+                      "firstPreview":  "2025-07-31",
+                      "opening":  "2025-09-28",
                       "openingLabel":  null,
                       "closing":  "2027-05-30",
                       "openRun":  false,
@@ -4737,6 +4737,881 @@
                       "opening":  "2027-05-11",
                       "openingLabel":  null,
                       "closing":  "2027-06-06",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "beautiful-jolie-gabor-her-glamorous-three-daughters-and-always-the-happiness-is-life",
+                      "title":  "Beautiful Jolie Gabor, Her Glamorous Three Daughters, and Always the Happiness is Life",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Musical",
+                      "theater":  "Theater 555",
+                      "address":  "555 W. 42nd St.",
+                      "firstPreview":  "2027-06-11",
+                      "opening":  "2027-06-27",
+                      "openingLabel":  null,
+                      "closing":  "2027-07-18",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "drunk-christmas-carol",
+                      "title":  "Drunk Christmas Carol",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Ruby Theatre",
+                      "address":  "35 W. 39th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-11-12",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-03",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "marilyn-exposed",
+                      "title":  "Marilyn Exposed",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Musical",
+                      "theater":  "Actors Temple Theatre",
+                      "address":  "339 W. 47th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-06-08",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-28",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "magic-mike-live",
+                      "title":  "Magic Mike Live",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Special",
+                      "theater":  "268 West 47th Street",
+                      "address":  "268 W. 47th St.",
+                      "firstPreview":  "2027-01-28",
+                      "opening":  "2027-02-11",
+                      "openingLabel":  null,
+                      "closing":  null,
+                      "openRun":  true,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "maybe-next-time",
+                      "title":  "Maybe Next Time",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Puerto Rican Traveling Theater",
+                      "address":  "304 W. 47th St.",
+                      "firstPreview":  "2026-12-04",
+                      "opening":  "2026-12-05",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-20",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "flora-the-red-menace",
+                      "title":  "Flora, the Red Menace",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Musical",
+                      "theater":  "AMT Theater",
+                      "address":  "354 W. 45th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-04-15",
+                      "openingLabel":  null,
+                      "closing":  "2027-04-25",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-infinite-wrench",
+                      "title":  "The Infinite Wrench",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Asylum NYC",
+                      "address":  "123 E. 24th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-07-10",
+                      "openingLabel":  null,
+                      "closing":  null,
+                      "openRun":  true,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "heart-of-a-dog",
+                      "title":  "Heart of a Dog",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Theater 86",
+                      "address":  "315 W. 39th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-11-05",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-06",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-falcon-king",
+                      "title":  "The Falcon King",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Theaterlab",
+                      "address":  "357 W. 36th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-12-03",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-13",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "santas-an-a-hole",
+                      "title":  "Santa\u0027s an A**hole",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "The Tank",
+                      "address":  "312 W. 36th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-12-09",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-22",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-most-evil-man-in-the-world",
+                      "title":  "The Most Evil Man in the World",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "artXnyc",
+                      "address":  "409 W. 14th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-01-08",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-17",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "instructions-for-a-seance",
+                      "title":  "Instructions for a Séance",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Special",
+                      "theater":  "artXnyc",
+                      "address":  "409 W. 14th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-02-12",
+                      "openingLabel":  null,
+                      "closing":  "2027-03-07",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "a-christmas-carol-at-the-merchants-house",
+                      "title":  "A Christmas Carol at the Merchant\u0027s House",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Special",
+                      "theater":  "Merchant\u0027s House Museum",
+                      "address":  "29 E. 4th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-11-24",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-03",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "cadel-lungs-on-legs",
+                      "title":  "CADEL: Lungs On Legs",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "MMAC Theater",
+                      "address":  "248 W. 60th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-03-30",
+                      "openingLabel":  null,
+                      "closing":  "2027-05-08",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "divine-beyond-the-flamingos",
+                      "title":  "Divine: Beyond The Flamingos!",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Marjorie S. Deane Little Theatre",
+                      "address":  "10 W. 64th St.",
+                      "firstPreview":  "2026-12-03",
+                      "opening":  "2026-12-08",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-17",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "shirley-chisholm-unbossed-and-unbowed",
+                      "title":  "Shirley Chisholm: Unbossed \u0026 Unbowed",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "West End Theatre",
+                      "address":  "263 W. 86th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-11-02",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-07",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "bachelor-party",
+                      "title":  "Bachelor Party!",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "West End Theatre",
+                      "address":  "263 W. 86th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-01-15",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-30",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-pirates-of-penzance",
+                      "title":  "The Pirates of Penzance",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Musical",
+                      "theater":  "Kaye Playhouse at Hunter College",
+                      "address":  "119 E. 68th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-01-09",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-17",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "too-bad-for-her",
+                      "title":  "Too Bad For Her",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Linda Gross Theater",
+                      "address":  "336 W. 20th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-01-09",
+                      "openingLabel":  null,
+                      "closing":  "2027-02-14",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "old-actress",
+                      "title":  "Old Actress",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Linda Gross Theater",
+                      "address":  "336 W. 20th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-03-18",
+                      "openingLabel":  null,
+                      "closing":  "2027-04-25",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "push",
+                      "title":  "Push",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Linda Gross Theater",
+                      "address":  "336 W. 20th St.",
+                      "firstPreview":  null,
+                      "opening":  "2027-05-27",
+                      "openingLabel":  null,
+                      "closing":  "2027-07-03",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-curious-incident-of-the-dog-in-the-night-time",
+                      "title":  "The Curious Incident of the Dog in the Night-Time",
+                      "district":  "Off-Broadway",
+                      "stage":  "Mezzanine Theatre",
+                      "type":  "Play",
+                      "theater":  "A.R.T./New York Theatres",
+                      "address":  "502 W. 53rd St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-11-20",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-06",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-unraveling",
+                      "title":  "The Unraveling",
+                      "district":  "Off-Broadway",
+                      "stage":  "Gural Theatre",
+                      "type":  "Play",
+                      "theater":  "A.R.T./New York Theatres",
+                      "address":  "502 W. 53rd St.",
+                      "firstPreview":  "2027-01-07",
+                      "opening":  "2027-01-11",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-24",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "terror-is-the-order-of-the-day-a-tragedy-of-the-french-revolution",
+                      "title":  "Terror is the Order of the Day: A Tragedy of the French Revolution",
+                      "district":  "Off-Broadway",
+                      "stage":  "Mezzanine Theatre",
+                      "type":  "Play",
+                      "theater":  "A.R.T./New York Theatres",
+                      "address":  "502 W. 53rd St.",
+                      "firstPreview":  "2027-02-26",
+                      "opening":  "2027-03-04",
+                      "openingLabel":  null,
+                      "closing":  "2027-03-28",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-dead-1904",
+                      "title":  "The Dead, 1904",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "American Irish Historical Society",
+                      "address":  "991 Fifth Ave.",
+                      "firstPreview":  "2026-11-21",
+                      "opening":  "2026-11-24",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-03",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "to-the-playground",
+                      "title":  "To The Playground",
+                      "district":  "Off-Broadway",
+                      "stage":  "The Downstairs",
+                      "type":  "Special",
+                      "theater":  "La MaMa",
+                      "address":  "66 E. 4th St.",
+                      "firstPreview":  null,
+                      "opening":  "2026-12-04",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-20",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "ceilidh",
+                      "title":  "Ceilidh",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Musical",
+                      "theater":  "Perelman Performing Arts Center",
+                      "address":  "251 Fulton St.",
+                      "firstPreview":  "2027-06-19",
+                      "opening":  "2027-06-24",
+                      "openingLabel":  null,
+                      "closing":  "2027-08-08",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "einstein-on-the-beach",
+                      "title":  "Einstein on the Beach",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Special",
+                      "theater":  "Park Avenue Armory",
+                      "address":  "643 Park Ave.",
+                      "firstPreview":  null,
+                      "opening":  "2027-09-14",
+                      "openingLabel":  null,
+                      "closing":  "2027-09-29",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "guernica-guernica",
+                      "title":  "Guernica Guernica",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Special",
+                      "theater":  "Park Avenue Armory",
+                      "address":  "643 Park Ave.",
+                      "firstPreview":  null,
+                      "opening":  "2027-12-07",
+                      "openingLabel":  null,
+                      "closing":  "2027-12-18",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "old-fools",
+                      "title":  "Old Fools",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Court Square Theater",
+                      "address":  "44-02 23rd St., Long Island City",
+                      "firstPreview":  null,
+                      "opening":  "2026-12-04",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-20",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "something-to-believe-in",
+                      "title":  "Something to Believe In",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Court Square Theater",
+                      "address":  "44-02 23rd St., Long Island City",
+                      "firstPreview":  "2027-01-07",
+                      "opening":  "2027-01-09",
+                      "openingLabel":  null,
+                      "closing":  "2027-01-30",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "elektra",
+                      "title":  "Elektra",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Polonsky Shakespeare Center",
+                      "address":  "262 Ashland Pl., Brooklyn",
+                      "firstPreview":  null,
+                      "opening":  "2026-11-10",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-13",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "king-lear",
+                      "title":  "King Lear",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Polonsky Shakespeare Center",
+                      "address":  "262 Ashland Pl., Brooklyn",
+                      "firstPreview":  null,
+                      "opening":  "2027-02-28",
+                      "openingLabel":  null,
+                      "closing":  "2027-03-28",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "letters-from-tyra",
+                      "title":  "Letters from Tyra",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Special",
+                      "theater":  "The Brick",
+                      "address":  "579 Metropolitan Ave., Brooklyn",
+                      "firstPreview":  null,
+                      "opening":  "2026-12-03",
+                      "openingLabel":  null,
+                      "closing":  "2026-12-20",
+                      "openRun":  false,
+                      "summary":  null,
+                      "schedule":  null,
+                      "stars":  [
+
+                                ],
+                      "tonys":  [
+
+                                ],
+                      "wikipedia":  null,
+                      "wikidata":  null,
+                      "lastSeen":  "2026-12-02"
+                  },
+                  {
+                      "id":  "the-tragedy-of-hamlet-prince-of-denmark",
+                      "title":  "The Tragedy of Hamlet, Prince of Denmark",
+                      "district":  "Off-Broadway",
+                      "stage":  null,
+                      "type":  "Play",
+                      "theater":  "Coffey Street Studio",
+                      "address":  "153 Coffey St., Brooklyn",
+                      "firstPreview":  "2027-01-22",
+                      "opening":  "2027-01-31",
+                      "openingLabel":  null,
+                      "closing":  "2027-02-14",
                       "openRun":  false,
                       "summary":  null,
                       "schedule":  null,
