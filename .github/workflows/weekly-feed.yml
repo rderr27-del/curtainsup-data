@@ -1,0 +1,76 @@
+# Rebuilds the Curtains Up feed from Wikipedia (Broadway) and the hand-kept off-broadway.json and extras.json,
+# then publishes site/ to GitHub Pages, where the app's daily check picks it up:
+#   https://rderr27-del.github.io/curtainsup-data/manifest.json
+# Runs every Monday, whenever a hand-kept file is pushed, and from the "Run workflow" button. No secrets needed.
+# If Wikipedia's tables look broken the build stops and last week's feed stays up (GitHub emails the owner).
+name: Weekly feed
+
+on:
+  schedule:
+    - cron: "0 11 * * 1" # Mondays 11:00 UTC (6 or 7 AM in New York)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - off-broadway.json
+      - extras.json
+      - build-feed.ps1
+
+permissions:
+  contents: write # commit registry.json and site/ (the builder's memory; also keeps the schedule alive)
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Windows PowerShell 5.1, the same as the owner's PC, so the builder runs the same in both.
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build feed
+        shell: powershell
+        run: .\build-feed.ps1
+
+      # registry.json keeps ids stable and remembers closed shows, so each week's result is committed.
+      # (Pushes made with the workflow's own token don't start this workflow again.)
+      - name: Save the builder's memory
+        shell: powershell
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry.json site
+          git commit -m "Weekly feed build"
+          if ($LASTEXITCODE -ne 0) { Write-Host "Nothing changed."; exit 0 }
+          git pull --rebase
+          git push
+          if ($LASTEXITCODE -ne 0) { Write-Host "::warning::Couldn't push registry.json." }
+          exit 0
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: feed
+          path: site
+          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: feed
+          path: site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

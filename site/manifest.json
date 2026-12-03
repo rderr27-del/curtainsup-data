@@ -1,0 +1,15 @@
+{
+    "schema":  1,
+    "version":  "2026-12-03T0336Z",
+    "sources":  [
+                    "wikipedia",
+                    "wikidata"
+                ],
+    "files":  {
+                  "shows":  {
+                                "path":  "shows.json",
+                                "bytes":  92832,
+                                "sha256":  "7b23775f0593913fc3c12035c943927400eb45b119c98b44e0f4e3d876fc23ab"
+                            }
+              }
+}

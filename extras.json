@@ -1,0 +1,18 @@
+{
+  "_about": "Kept by hand. Adds what no free source has (weekly schedule, current stars) and corrects anything the builder got wrong from Wikipedia. Keys under shows are show ids from site/shows.json. Any field here replaces the built one: schedule, stars, nytPick, firstPreview, opening, closing, openRun, type, theater, address, summary, title. Fields starting with _ are notes and are ignored.",
+  "_scheduleFormat": "Days Mon..Sun, each a list of 24-hour curtain times in New York, e.g. {\"Tue\": [\"19:00\"], \"Wed\": [\"14:00\", \"19:30\"]}. Leave a day out when there's no show.",
+  "_nytPick": "true when The New York Times named the production a Critic's Pick in its review. The Times has no theater data feed, so this is checked by hand. Store only the fact, never review text.",
+  "_nytChecked": "Picks checked Dec 1, 2026 for every show then playing. The Times blocks automated reading, so each pick rests on other sites that report its badge: TodayTix's 'NYT Critic's Picks' collection, Show-Score's review listings, Playbill's review roundups (an asterisk marks a Critic's Pick) and the show's own site. Show-Score leaves some recent picks unmarked, so a 'no' there isn't trusted alone. Not marked for lack of a clear answer: Chicago (TodayTix lists it; Show-Score shows the 1996 review unmarked), Hadestown, Six, & Juliet, and shows opened since Nov 2026 whose reviews weren't found.",
+  "shows": {
+    "hamilton": { "nytPick": true, "_nytSource": "Show-Score: Ben Brantley, Aug 6, 2015, marked Critic's Pick" },
+    "harry-potter-and-the-cursed-child": { "nytPick": true, "_nytSource": "Show-Score: Alexis Soloski, Dec 7, 2021 (the current one-part production), marked Critic's Pick" },
+    "the-book-of-mormon": { "nytPick": true, "_nytSource": "Show-Score: Ben Brantley, Aug 20, 2014, marked Critic's Pick" },
+    "maybe-happy-ending": { "nytPick": true, "_nytSource": "TodayTix collection; the show's site quotes Jesse Green's Nov 12, 2024 review as a Critic's Pick" },
+    "oh-mary": { "nytPick": true, "_nytSource": "TodayTix collection; Playbill roundup marks Jesse Green's Jul 11, 2024 review as a Critic's Pick" },
+    "buena-vista-social-club": { "nytPick": true, "_nytSource": "TodayTix collection; Playbill roundup marks Elisabeth Vincentelli's Mar 19, 2025 review with its Critic's Pick asterisk" },
+    "schmigadoon": { "nytPick": true, "_nytSource": "TodayTix collection (Show-Score lists Elisabeth Vincentelli, Apr 20, 2026, unmarked)" },
+    "the-rocky-horror-show": { "nytPick": true, "_nytSource": "TodayTix collection (Show-Score lists Helen Shaw, Apr 23, 2026, unmarked)" },
+    "downstate": { "nytPick": true, "_nytSource": "TodayTix collection, Broadway run (Show-Score lists Helen Shaw, Nov 15, 2026, unmarked)" },
+    "much-ado-about-nothing": { "nytPick": true, "_nytSource": "TodayTix collection, Winter Garden run (Show-Score lists Helen Shaw, Nov 19, 2026, unmarked)" }
+  }
+}
