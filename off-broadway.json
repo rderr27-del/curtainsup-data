@@ -1,6 +1,6 @@
 {
   "_about": "Kept by hand: Off-Broadway shows, which no free source lists (see off-broadway-theaters.md). Commercial houses and the nonprofit companies' seasons. Each show: title, type (Musical / Play / Special), theater (a key of theaters), optional stage, firstPreview, opening, closing (yyyy-MM-dd; leave out what isn't announced), openRun (true when there's no end date), optional wikipedia (an article about this work, for the summary), and _source (where the dates came from; ignored). When only the first performance is known, it is used as the opening. Remove a show once it has closed; the feed keeps it, with its closing date, so people's marks still work. A show taken off before its closing date is treated as closed on the day it went.",
-  "_checked": "Dates checked 2026-12-02 against TDF's Show Finder (all 288 listings under its Off Broadway filter; kept those tagged Off Broadway), producers' announcements and news reports (Playbill, TheaterMania, Broadway.com, New York Theatre Guide). Only facts (titles, theaters, dates) are recorded. Left out for now: festivals and season umbrella listings (BAM Next Wave, Under the Radar, The Exponential Festival, La MaMa Puppet Festival, The Democracy Cycle Festival, Out-FRONT! Festival, The Fire This Time Festival, New Victory Theater season, Repertorio Español), stand-up sets (Jena Friedman), and Off-Off-Broadway listings.",
+  "_checked": "Dates checked 2026-12-07 against TDF's Show Finder (all 289 listings under its Off Broadway filter; kept those tagged Off Broadway; first full check 2026-12-02), producers' announcements and news reports (Playbill, TheaterMania, Broadway.com, New York Theatre Guide). Only facts (titles, theaters, dates) are recorded. Left out for now: festivals and season umbrella listings (BAM Next Wave, Under the Radar, The Exponential Festival, La MaMa Puppet Festival, The Democracy Cycle Festival, Out-FRONT! Festival, The Fire This Time Festival, The International Fringe Encore Series, New Victory Theater season, Repertorio Español), stand-up sets (Jena Friedman), shows in comedy clubs (Broadway Magic Hour), and Off-Off-Broadway listings.",
   "theaters": {
     "New World Stages": "340 W. 50th St.",
     "Cherry Lane Theatre": "38 Commerce St.",
@@ -71,7 +71,9 @@
     "Polonsky Shakespeare Center": "262 Ashland Pl., Brooklyn",
     "The Brick": "579 Metropolitan Ave., Brooklyn",
     "Coffey Street Studio": "153 Coffey St., Brooklyn",
-    "Court Square Theater": "44-02 23rd St., Long Island City"
+    "Court Square Theater": "44-02 23rd St., Long Island City",
+    "Players Theatre": "115 MacDougal St.",
+    "Judson Memorial Church": "55 Washington Sq. S."
   },
   "shows": [
     { "title": "The Play That Goes Wrong", "type": "Play", "theater": "New World Stages", "stage": "Stage 4", "firstPreview": "2019-02-11", "opening": "2019-02-20", "openRun": true, "wikipedia": "The Play That Goes Wrong", "_source": "Wikipedia, New World Stages show history (moved from Broadway); first preview and opening from TDF Show Finder, checked 2026-12-02" },
@@ -112,11 +114,13 @@
     { "title": "Masquerade", "type": "Musical", "theater": "218 West 57th Street", "firstPreview": "2025-07-31", "opening": "2025-09-28", "closing": "2027-05-30", "_source": "TDF Show Finder, checked 2026-12-02 (first preview, opening; TDF says open run); BroadwayWorld (extension to May 30, 2027)" },
     { "title": "Marilyn Exposed", "type": "Musical", "theater": "Actors Temple Theatre", "opening": "2026-06-08", "closing": "2026-12-28", "_source": "TDF Show Finder" },
     { "title": "Magic Mike Live", "type": "Special", "theater": "268 West 47th Street", "firstPreview": "2027-01-28", "opening": "2027-02-11", "openRun": true, "_source": "TDF Show Finder" },
-    { "title": "Maybe Next Time", "type": "Play", "theater": "Puerto Rican Traveling Theater", "firstPreview": "2026-12-04", "opening": "2026-12-05", "closing": "2026-12-20", "_source": "TDF Show Finder" },
+    { "title": "Maybe Next Time", "type": "Play", "theater": "Puerto Rican Traveling Theater", "firstPreview": "2026-12-03", "opening": "2026-12-05", "closing": "2026-12-20", "_source": "TDF Show Finder, checked 2026-12-07 (first preview moved up a day)" },
     { "title": "Flora, the Red Menace", "type": "Musical", "theater": "AMT Theater", "opening": "2027-04-15", "closing": "2027-04-25", "_source": "TDF Show Finder" },
+    { "title": "Tenderloin", "type": "Musical", "theater": "AMT Theater", "opening": "2027-04-29", "closing": "2027-05-09", "_source": "TDF Show Finder" },
     { "title": "The Infinite Wrench", "type": "Play", "theater": "Asylum NYC", "opening": "2026-07-10", "openRun": true, "_source": "TDF Show Finder" },
     { "title": "Heart of a Dog", "type": "Play", "theater": "Theater 86", "opening": "2026-11-05", "closing": "2026-12-06", "_source": "TDF Show Finder" },
     { "title": "The Falcon King", "type": "Play", "theater": "Theaterlab", "opening": "2026-12-03", "closing": "2026-12-13", "_source": "TDF Show Finder" },
+    { "title": "The Boy From Bantay", "type": "Play", "theater": "Theaterlab", "firstPreview": "2027-01-13", "opening": "2027-01-14", "closing": "2027-01-24", "_source": "TDF Show Finder (solo show)" },
     { "title": "Santa's an A**hole", "type": "Play", "theater": "The Tank", "opening": "2026-12-09", "closing": "2026-12-22", "_source": "TDF Show Finder" },
     { "title": "The Most Evil Man in the World", "type": "Play", "theater": "artXnyc", "opening": "2027-01-08", "closing": "2027-01-17", "_source": "TDF Show Finder" },
     { "title": "Instructions for a Séance", "type": "Special", "theater": "artXnyc", "opening": "2027-02-12", "closing": "2027-03-07", "_source": "TDF Show Finder" },
@@ -133,6 +137,7 @@
     { "title": "Anthony Devito: Jersey Boy", "type": "Play", "theater": "SoHo Playhouse", "opening": "2026-12-09", "closing": "2026-12-20", "_source": "TDF Show Finder" },
     { "title": "The (Very Gay) Christmas Prince", "type": "Play", "theater": "SoHo Playhouse", "opening": "2026-12-16", "closing": "2027-01-03", "_source": "TDF Show Finder" },
     { "title": "Fly, You Fools", "type": "Play", "theater": "SoHo Playhouse", "opening": "2026-12-19", "closing": "2027-01-02", "_source": "TDF Show Finder" },
+    { "title": "Big Stuff", "type": "Play", "theater": "SoHo Playhouse", "firstPreview": "2027-02-04", "opening": "2027-02-07", "closing": "2027-02-28", "_source": "TDF Show Finder" },
 
     { "title": "The Steel Man", "type": "Play", "theater": "59E59 Theaters", "firstPreview": "2026-11-03", "opening": "2026-11-08", "closing": "2026-12-13", "_source": "TDF Show Finder" },
     { "title": "Fantasma", "type": "Play", "theater": "59E59 Theaters", "firstPreview": "2026-11-07", "opening": "2026-11-22", "closing": "2026-12-20", "_source": "TDF Show Finder" },
@@ -208,6 +213,7 @@
 
     { "title": "Waiting for Lefty", "type": "Play", "theater": "Classic Stage Company", "firstPreview": "2026-10-15", "opening": "2026-11-02", "closing": "2026-12-06", "_source": "TDF Show Finder" },
     { "title": "Penelope", "type": "Musical", "theater": "Classic Stage Company", "firstPreview": "2026-12-10", "opening": "2026-12-12", "closing": "2027-01-21", "_source": "TDF Show Finder" },
+    { "title": "Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean", "type": "Musical", "theater": "Classic Stage Company", "firstPreview": "2027-02-11", "opening": "2027-03-01", "closing": "2027-03-28", "_source": "TDF Show Finder" },
 
     { "title": "The Hairy Ape", "type": "Play", "theater": "Irish Repertory Theatre", "firstPreview": "2026-09-25", "opening": "2026-10-04", "closing": "2026-12-06", "_source": "TDF Show Finder" },
     { "title": "The Good Thief", "type": "Play", "theater": "Irish Repertory Theatre", "firstPreview": "2026-11-07", "opening": "2026-11-12", "closing": "2026-12-20", "_source": "TDF Show Finder" },
@@ -227,6 +233,7 @@
     { "title": "Beyond Words", "type": "Play", "theater": "Ensemble Studio Theatre", "firstPreview": "2027-02-08", "opening": "2027-02-18", "closing": "2027-03-07", "_source": "TDF Show Finder" },
     { "title": "lucky/bird", "type": "Play", "theater": "Ensemble Studio Theatre", "firstPreview": "2027-05-17", "opening": "2027-05-27", "closing": "2027-06-13", "_source": "TDF Show Finder" },
     { "title": "Blanca & Inés", "type": "Play", "theater": "INTAR Theatre", "firstPreview": "2027-01-30", "opening": "2027-02-07", "closing": "2027-02-28", "_source": "TDF Show Finder" },
+    { "title": "The Master's Tools", "type": "Play", "theater": "The Flea", "opening": "2027-01-08", "closing": "2027-01-31", "_source": "TDF Show Finder (first performance)" },
     { "title": "Every Wednesday Night", "type": "Musical", "theater": "The Flea", "opening": "2027-03-23", "closing": "2027-04-25", "_source": "TDF Show Finder" },
     { "title": "Looking at You", "type": "Musical", "theater": "HERE", "opening": "2027-01-15", "closing": "2027-01-23", "_source": "TDF Show Finder" },
     { "title": "A View from the Bridge", "type": "Play", "theater": "La MaMa", "stage": "Ellen Stewart Theatre", "firstPreview": "2026-11-27", "opening": "2026-12-13", "closing": "2027-02-27", "_source": "TDF Show Finder" },
@@ -234,6 +241,8 @@
     { "title": "To The Playground", "type": "Special", "theater": "La MaMa", "stage": "The Downstairs", "opening": "2026-12-04", "closing": "2026-12-20", "_source": "TDF Show Finder (theater now announced)" },
     { "title": "Fragment Fifteen", "type": "Play", "theater": "Theater for the New City", "opening": "2026-12-26", "closing": "2027-01-10", "_source": "TDF Show Finder" },
     { "title": "A Christmas Carol, Oy! Hanukkah, Merry Kwanzaa, Happy Ramadan", "type": "Special", "theater": "Theater for the New City", "opening": "2026-12-26", "closing": "2027-01-10", "_source": "TDF Show Finder" },
+    { "title": "A Christmas Carol the Musical", "type": "Musical", "theater": "Players Theatre", "opening": "2026-11-29", "closing": "2026-12-30", "_source": "TDF Show Finder (first performance)" },
+    { "title": "The Table", "type": "Play", "theater": "Judson Memorial Church", "opening": "2027-01-17", "closing": "2027-01-31", "_source": "TDF Show Finder (first performance)" },
     { "title": "Riders to the Sea and Macbeth", "type": "Play", "theater": "Irish Arts Center", "opening": "2027-02-18", "closing": "2027-03-21", "_source": "TDF Show Finder" },
 
     { "title": "A Christmas Carol", "type": "Play", "theater": "Perelman Performing Arts Center", "firstPreview": "2026-11-20", "opening": "2026-12-03", "closing": "2027-01-03", "_source": "TDF Show Finder; PAC NYC season" },
