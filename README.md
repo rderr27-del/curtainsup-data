@@ -17,6 +17,7 @@ license. Wikidata ids are CC0. Dates, titles and theaters are facts.
 | `off-broadway.json` | **Kept by hand.** Off-Broadway shows (title, type, theater, stage, dates, optional article) and the theaters' addresses. No free source lists them; dates are written down by hand from TDF's Show Finder and news reports (facts only). Commercial houses and nonprofit seasons; check every couple of weeks. Background in `off-broadway-theaters.md`. |
 | `extras.json` | **Kept by hand.** Weekly schedules and current stars, and corrections to anything taken from Wikipedia. Keyed by show id. |
 | `registry.json` | Every production the feed has ever listed. Written by the builder; commit it, because it keeps ids stable and keeps closed shows' details. |
+| `backfill-history.ps1` | **One-time** (Dec 2026). Added the Broadway productions of the three years before the feed began, for the app's Theaters pages: it reads one old revision a week of Wikipedia's *Broadway theatre* article (back to Dec 2023; the table there has the same columns), follows each production through them, and adds the closed ones to `registry.json` with the details the builder reads (summary, first preview, Wikidata, Tonys). Uses the builder's own functions, ids and request pacing; `-DryRun` reports without writing. Shows that never reached the current-productions table aren't added; a show dropped without a closing date gets the last week it was listed. Then run the builder to publish. |
 | `site/shows.json` | Published: every show (current, upcoming and closed). |
 | `site/manifest.json` | Published: feed version and each file's size and SHA-256, the same scheme as Now Showing. |
 
@@ -52,6 +53,8 @@ before the new one opens.
 - A show that disappears from Wikipedia while it still had no closing date, or one still ahead, is marked closed on
   the day it was last seen. If it reappears, it matches its old entry and gets its dates back.
 - A new feed version is written only when `shows.json` changed.
+- Theater names: an upcoming show takes the current table's spelling of its theater ("Theater" and "Theatre" alike), so
+  the app doesn't list one house twice (Dec 2026: the Stephen Sondheim).
 
 ## Known gaps (Dec 1, 2026)
 

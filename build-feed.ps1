@@ -112,6 +112,8 @@ function Remove-Refs([string]$s) {
 # (<span style="display:none">2026-11-11</span>) are dropped.
 function Get-PlainText([string]$s) {
     $s = [regex]::Replace($s, '<span[^>]*display:\s*none[^>]*>[^<]*</span>', '')
+    # {{sortname|The|Last Five Years}} (a template that sorts a title without its "The") -> The Last Five Years
+    $s = [regex]::Replace($s, '(?i)\{\{sortname\|([^|}]*)\|([^|}]*)[^}]*\}\}', '$1 $2')
     $s = [regex]::Replace($s, '\[\[([^\]|]*)\|([^\]]*)\]\]', '$2')
     $s = [regex]::Replace($s, '\[\[([^\]]*)\]\]', '$1')
     $s = [regex]::Replace($s, '\{\{(?:TableTBA|TBA|TBD)[^}]*\}\}', '')
@@ -157,6 +159,11 @@ function Read-TitleCell([string]$cell) {
     $article = $null
     $m = [regex]::Match($cell.Trim(), "^(?:'')?\[\[([^\]|]+)(?:\|([^\]]+))?\]\](?:'')?$")
     if ($m.Success) { $article = $m.Groups[1].Value.Trim() }
+    # ''{{sortname|The|Last Five Years}}'' links to "The Last Five Years" (or to its third part, when given).
+    $m = [regex]::Match($cell.Trim(), "(?i)^(?:'')?\{\{sortname\|([^|}]*)\|([^|}]*)(?:\|([^|}=]*))?([^}]*)\}\}(?:'')?$")
+    if ($m.Success -and $m.Groups[4].Value -notmatch '(?i)nolink') {
+        $article = if ($m.Groups[3].Value.Trim()) { $m.Groups[3].Value.Trim() } else { "$($m.Groups[1].Value.Trim()) $($m.Groups[2].Value.Trim())" }
+    }
     [pscustomobject]@{ Title = $title; Article = $article }
 }
 
@@ -335,6 +342,10 @@ function Test-SameShow($a, $b) {
     return (Get-Slug $a.title) -eq (Get-Slug $b.title)
 }
 
+# One theater, whatever the spelling: "Stephen Sondheim Theater" and "Stephen Sondheim Theatre" (Wikipedia's tables
+# aren't consistent). Upcoming shows take the current table's spelling, so the app lists the house once.
+function Get-TheaterKey([string]$name) { return ($name.Trim().ToLowerInvariant() -replace 'theatre', 'theater' -replace '\s+', ' ') }
+
 # ── Build ────────────────────────────────────────────────────────────────────
 
 Write-Host "Building for $($TodayDate.ToString('yyyy-MM-dd')) (New York)"
@@ -362,6 +373,9 @@ if ($current.Count -lt $MinCurrentShows) {
     throw "Only $($current.Count) current productions found (expected at least $MinCurrentShows). The Wikipedia table may be broken; nothing was written."
 }
 
+$theaterSpelling = @{}
+foreach ($c in $current) { $theaterSpelling[(Get-TheaterKey $c.Theater)] = $c.Theater }
+
 # Upcoming productions: Production | Type | Theater | Expected opening | Ref.
 $upcoming = @()
 foreach ($cells in (Get-TableRows $broadway '===Upcoming productions===')) {
@@ -370,6 +384,7 @@ foreach ($cells in (Get-TableRows $broadway '===Upcoming productions===')) {
     if (-not $title.Title) { continue }
     $opening = Read-DateCell $cells[3]
     $theater = Get-PlainText $cells[2]
+    if ($theater -and $theaterSpelling.ContainsKey((Get-TheaterKey $theater))) { $theater = $theaterSpelling[(Get-TheaterKey $theater)] }
     $upcoming += [pscustomobject]@{
         Title = $title.Title; Article = $title.Article; Type = Get-PlainText $cells[1]
         Theater = if ($theater) { $theater } else { $null }; Address = $null
