@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "version":  "2026-12-19T1839Z",
+    "version":  "2026-12-21T1556Z",
     "sources":  [
                     "wikipedia",
                     "wikidata"
@@ -8,8 +8,8 @@
     "files":  {
                   "shows":  {
                                 "path":  "shows.json",
-                                "bytes":  186128,
-                                "sha256":  "b46f8d4b408319b5e9959fde922396a76220f4fc47ceef072a942c11d666dc07"
+                                "bytes":  187903,
+                                "sha256":  "84629c8da1c17a15a34156e4a66dc63ed2d721c011a386920f7a3c08388ba8eb"
                             }
               }
 }
